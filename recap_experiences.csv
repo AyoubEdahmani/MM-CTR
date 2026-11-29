@@ -1,0 +1,21 @@
+exp,modèle,AUC valid,LogLoss valid,remarque
+E1,DIN (baseline),0.7506,0.433,
+E2,+ Transformer (attention DIN),0.7588,0.4292,
+E3,Transformer + MHA,0.7562,0.4306,MHA moins bon que DIN-att
+E4,Transformer + MHA + DCNv2,0.759,0.4293,
+E5,Transformer + DIN-att + DCNv2 (3 ép.),0.7645,0.4262,architecture retenue
+E6,E5 + perte listwise,0.7592,0.4306,rejeté
+E7,"E5, 6 époques",0.7755,0.4222,surapprentissage après ép. 3
+E8,E7 + dropout 0.2,0.7724,0.4225,
+E9,"E5, 4 époques",0.772,0.4213,
+E10,E9 + weight decay 0.05,0.7726,0.4208,classement : 0.7730
+E11,id_emb 16 dims,0.7594,0.4283,l'ID est un signal utile
+E12,id_emb 4 dims,0.7585,0.4287,
+E13,id_emb 128 dims,0.7725,0.4221,
+E14,lr = 5e-4,0.7547,0.4305,sous-apprentissage
+E15,lr = 2e-3  (MODÈLE FINAL),0.7770 ,0.4199,classement : 0.7770
+E16,lr = 4e-3,0.7762,0.418,
+E17,lr embeddings séparé,0.7742,0.4192,
+E18,"lr = 2e-3, 3 époques",0.7745,0.4191,
+E19,Item-ID dropout 20 %,0.7657,0.4248,rejeté
+E20,Item-ID dropout 40 %,0.7579,0.4293,rejeté
