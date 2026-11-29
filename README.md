@@ -7,6 +7,10 @@ Un seul modèle neuronal, entraîné de bout en bout, avec les embeddings d'item
 **Utilisateur Codabench :** aeb49
 **Compétition :** https://www.codabench.org/competitions/5372/
 
+## Résumé graphique
+
+![Pipeline de bout en bout](figures/graphical_abstract.png)
+
 ## Résultats
 
 | Modèle | AUC validation | AUC classement Codabench |
